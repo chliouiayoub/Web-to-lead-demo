@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Web-to-Lead Demo</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-100 flex items-center justify-center min-h-screen">
+  <div class="bg-white shadow-lg rounded-xl p-8 max-w-md w-full">
+    <h2 class="text-2xl font-bold mb-6 text-center text-blue-600">Contactez-nous</h2>
+
+    <!-- Web-to-Lead Form -->
+    <form action="https://webto.salesforce.com/servlet/servlet.WebToLead?encoding=UTF-8&orgId=00DWx000006nV41" method="POST" class="space-y-4">
+      
+      <!-- Hidden Fields -->
+      <input type="hidden" name="oid" value="00DWx000006nV41">
+      <input type="hidden" name="retURL" value="https://kingpelagique.com/en/product/">
+
+      <!-- Civilité -->
+      <div>
+        <label for="salutation" class="block text-gray-700">Civilité</label>
+        <select id="salutation" name="salutation" class="mt-1 w-full border-gray-300 rounded-lg shadow-sm focus:border-blue-500 focus:ring-blue-500">
+          <option value="">- Aucun -</option>
+          <option value="Mr.">Mr.</option>
+          <option value="Ms.">Ms.</option>
+          <option value="Mrs.">Mrs.</option>
+          <option value="Dr.">Dr.</option>
+          <option value="Prof.">Prof.</option>
+          <option value="Mx.">Mx.</option>
+        </select>
+      </div>
+
+      <!-- Prénom -->
+      <div>
+        <label for="first_name" class="block text-gray-700">Prénom</label>
+        <input id="first_name" name="first_name" type="text" maxlength="40" class="mt-1 w-full border-gray-300 rounded-lg shadow-sm focus:border-blue-500 focus:ring-blue-500">
+      </div>
+
+      <!-- Nom -->
+      <div>
+        <label for="last_name" class="block text-gray-700">Nom</label>
+        <input id="last_name" name="last_name" type="text" maxlength="80" class="mt-1 w-full border-gray-300 rounded-lg shadow-sm focus:border-blue-500 focus:ring-blue-500">
+      </div>
+
+      <!-- Email -->
+      <div>
+        <label for="email" class="block text-gray-700">Adresse e-mail</label>
+        <input id="email" name="email" type="email" maxlength="80" class="mt-1 w-full border-gray-300 rounded-lg shadow-sm focus:border-blue-500 focus:ring-blue-500">
+      </div>
+
+      <!-- Société -->
+      <div>
+        <label for="company" class="block text-gray-700">Société</label>
+        <input id="company" name="company" type="text" maxlength="40" class="mt-1 w-full border-gray-300 rounded-lg shadow-sm focus:border-blue-500 focus:ring-blue-500">
+      </div>
+
+      <!-- Ville -->
+      <div>
+        <label for="city" class="block text-gray-700">Ville</label>
+        <input id="city" name="city" type="text" maxlength="40" class="mt-1 w-full border-gray-300 rounded-lg shadow-sm focus:border-blue-500 focus:ring-blue-500">
+      </div>
+
+      <!-- Submit Button -->
+      <button type="submit" class="w-full bg-blue-600 text-white font-semibold py-2 rounded-lg hover:bg-blue-700 transition">
+        Envoyer
+      </button>
+    </form>
+  </div>
+</body>
+</html>
